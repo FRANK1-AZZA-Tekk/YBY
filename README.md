@@ -1,36 +1,46 @@
-# YBY ZERO
+# YBY
 
-YBY ZERO é o núcleo inicial do ecossistema YBY: uma plataforma wearable conversacional, distribuída e offline-first.
+**YBY** (You By Yourself) é o repositório **canônico de produto**: visão, requisitos, roadmap e ADRs de ecossistema.
 
-## Arquitetura
+Princípio: **Function over Form**. Local-first. Privacidade por padrão.
 
-- **PC:** cérebro principal, memória, RAG e inferência local.
-- **Xiaomi 12:** gateway de áudio, roteamento e fallback móvel.
-- **Fones:** entrada e saída de voz.
-- **T-Watch S3 Plus:** status, vibração, confirmação e modo seguro.
-- **Ollama:** inferência local.
-- **OpenRouter:** roteamento externo e fallback opcional.
-- **Gemini Live/OpenAI Realtime:** camada premium de voz em tempo real.
+## Repositórios canônicos
 
-## Pilares v0.1
+| Repo | Papel |
+|---|---|
+| **YBY** (este) | Produto / visão / requisitos / ADRs de produto |
+| [yby-core](https://github.com/FRANK1-AZZA-Tekk/yby-core) | Orquestrador + **Docker Compose canônico** |
+| [yby-seed](https://github.com/FRANK1-AZZA-Tekk/yby-seed) | CLI, safety, vault, skills |
+| [yby-watch](https://github.com/FRANK1-AZZA-Tekk/yby-watch) | Firmware do wearable (cliente fino) |
+
+> O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**.
+
+## Documentação
+
+- [Visão](docs/visao.md)
+- [Roadmap](docs/roadmap.md)
+- [Requisitos](docs/requisitos.md)
+- [Arquitetura do ecossistema](docs/arquitetura-ecossistema.md)
+- [Privacidade](docs/privacidade.md)
+- [Segurança](docs/seguranca.md)
+- [Repositórios](docs/repositorios.md)
+- [ADRs de produto](docs/adr/README.md)
+- Specs históricas: [YBY ZERO v0.1](docs/YBY_ZERO_SPEC_v0.1.md), [Dossiê mestre](docs/YBY_DOSSIE_MESTRE_2026-10.md)
+
+## Pilares
 
 1. Eventos versionados.
 2. Roteamento por privacidade, latência, custo e capacidade.
-3. Voz em tempo real com providers substituíveis.
-4. Privacidade por níveis P0–P3.
-5. Observabilidade por interação.
+3. Voz com providers substituíveis.
+4. Privacidade P0–P3.
+5. Observabilidade local por interação.
 6. Degradação segura e fallback progressivo.
+7. Telemetria **default off**; browser agent **fora** do modo privado.
+8. Wearable = cliente fino (sem LLM no relógio).
 
-## Princípios
+## Desenvolvimento (legado de código neste repo)
 
-- Function over Form.
-- Offline-first.
-- Privacidade por padrão.
-- Fallback progressivo.
-- Provedores substituíveis.
-- Eventos versionados.
-
-## Desenvolvimento
+Há código experimental/legado de UI/backend neste repositório. Novas features de runtime devem ir para **yby-core** / **yby-seed** conforme [ADR 0005](docs/adr/0005-fronteira-core-seed.md).
 
 ```bash
 python -m venv .venv
@@ -40,3 +50,7 @@ make test
 ```
 
 Nenhuma chave de API deve ser commitada. Use `.env` local a partir de `.env.example`.
+
+## Inventário / backup
+
+Relatório Phase 0 (espelhos + hashes): ver artefato da consolidação e resumo em [docs/repositorios.md](docs/repositorios.md).
