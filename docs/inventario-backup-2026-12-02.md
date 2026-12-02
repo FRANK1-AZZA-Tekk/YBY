@@ -120,3 +120,9 @@ a337cd965e5d03d69eb31f2ffd21cf45d602831f17ee960e0a42d44ef54e4989  yby-seed.bare.
 71a89707eb788727cc232ff9a38837b7d80d43a9869a4879c10f59920ab02508  yby-watch.bare.tar
 3be48eab41150e940a548062f898e20f19c6436e8789160c2de0331a8772c992  YBY-YOU-BY-YOURSELF.bare.tar
 ```
+
+## 5b. Secret classification (follow-up)
+
+- yby-seed hits: **fixtures/placeholders** in unit tests (sanitizer/engine/evo) — OK.
+- FRANK_ZER0 `docker-compose.yml`: env-style password keys (not copied).
+- FRANK_ZER0 `hardware/frank_esp32.ino`: **hardcoded Wi-Fi password string** present in legacy history — do not migrate; rotate if that SSID was real.
