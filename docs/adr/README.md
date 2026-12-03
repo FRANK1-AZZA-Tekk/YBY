@@ -15,3 +15,7 @@ Decisões de produto/ecossistema. ADRs de stack Docker/orquestração vivem em *
 | [0009](0009-browser-agent-fora-privado.md) | Browser agent fora do modo privado | Aceito |
 
 Data de consolidação: 2026-12-02.
+
+## Numeração vs yby-core
+
+Os ADRs neste repositório são de **produto/fronteira**. Os ADRs em [yby-core/docs/adr](https://github.com/FRANK1-AZZA-Tekk/yby-core/tree/main/docs/adr) são de **stack** (Mem0, Compose, modo privado, harness). Números iguais **não** significam o mesmo ADR — cite sempre o repositório.

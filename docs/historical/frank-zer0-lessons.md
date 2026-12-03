@@ -1,27 +1,23 @@
 # Lições históricas — FRANK_ZER0 → yby-watch
-\n> Espelho documental no hub YBY. Canônico de firmware: yby-watch.
 
-O firmware canônico do T-Watch S3 Plus vive neste repositório (**yby-watch**), não em FRANK_ZER0.
+> Espelho no hub YBY. **Fonte canônica:** [yby-watch/docs/historical/frank-zer0-lessons.md](https://github.com/FRANK1-AZZA-Tekk/yby-watch/blob/main/docs/historical/frank-zer0-lessons.md) (após merge do PR docs).
+
+O firmware canônico do T-Watch S3 Plus vive em **yby-watch**, não em FRANK_ZER0.
 
 ## Referência de linhagem (somente leitura)
 
 - Repo legado: https://github.com/FRANK1-AZZA-Tekk/FRANK_ZER0
-- Tip SHA documentado em FRANK_ZER0 `ARCHIVE.md`: `3fd9c20e4e5e527f882fe34d88c0cfb13d3bff9f`
-- Código experimental: `esp32/` naquele commit (Arduino/ESPHome). **Não** copiar como SoT.
+- Tip SHA de código (`esp32/`): `adac4a400c4a3b4794fe2f5b56f576665bf68036`
+- **Não** copiar sketches como SoT.
 
 ## O que aproveitar como lição (docs)
 
-- Energia / sleep / BLE-first como requisitos de produto
-- Wearable = cliente fino (sem LLM no relógio) — alinhado a yby-core ADR 0006
+- Energia / sleep / BLE-first
+- Wearable = cliente fino (yby-core ADR 0006)
 - UI/HUD minimalista; HITL no dispositivo
 
 ## O que NÃO migrar
 
-- Compose / backend TS / Railway deploy
-- Senhas Wi-Fi embutidas em sketches
-- Stack voz cloud (Groq/Gemini) como padrão privado
-
-## Estado deste repo
-
-- `main` inicia vazio (estrutura + `test/`)
-- Firmware completo: PR #1 (`cursor/yby-watch-core-v01-*`) — merge manual após review
+- Compose / backend TS / Railway
+- Senhas Wi-Fi em sketches
+- Voz cloud (Groq/Gemini) como padrão privado
