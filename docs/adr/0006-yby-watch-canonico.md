@@ -1,5 +1,7 @@
 # ADR 0006 — yby-watch canônico do firmware
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

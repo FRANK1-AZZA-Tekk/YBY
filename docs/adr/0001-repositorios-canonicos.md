@@ -1,5 +1,7 @@
 # ADR 0001 — Repositórios canônicos do ecossistema YBY
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

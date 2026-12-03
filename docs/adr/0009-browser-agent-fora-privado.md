@@ -1,5 +1,7 @@
 # ADR 0009 — Browser agent fora do modo privado
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

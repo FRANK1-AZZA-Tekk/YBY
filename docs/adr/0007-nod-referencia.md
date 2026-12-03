@@ -1,5 +1,7 @@
 # ADR 0007 — Nod como referência, não dependência
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

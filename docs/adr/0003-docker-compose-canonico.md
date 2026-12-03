@@ -1,5 +1,7 @@
 # ADR 0003 — Docker Compose canônico no yby-core
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

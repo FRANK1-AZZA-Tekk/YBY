@@ -1,5 +1,7 @@
 # ADR 0005 — Fronteira yby-core × yby-seed
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

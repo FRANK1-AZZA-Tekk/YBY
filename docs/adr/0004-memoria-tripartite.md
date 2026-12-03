@@ -1,5 +1,7 @@
 # ADR 0004 — Memória tripartite: Mem0, Open Notebook, Obsidian/vault
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 
