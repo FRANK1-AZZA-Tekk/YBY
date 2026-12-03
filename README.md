@@ -10,10 +10,13 @@ Princípio: **Function over Form**. Local-first. Privacidade por padrão.
 |---|---|
 | **YBY** (este) | Produto / visão / requisitos / ADRs de produto |
 | [yby-core](https://github.com/FRANK1-AZZA-Tekk/yby-core) | Orquestrador + **Docker Compose canônico** |
-| [yby-seed](https://github.com/FRANK1-AZZA-Tekk/yby-seed) | CLI, safety, vault, skills |
+| [yby-seed](https://github.com/FRANK1-AZZA-Tekk/yby-seed) | CLI, safety, vault, voz local, skills |
 | [yby-watch](https://github.com/FRANK1-AZZA-Tekk/yby-watch) | Firmware do wearable (cliente fino) |
+| [yby-seed-local](https://github.com/FRANK1-AZZA-Tekk/yby-seed-local) | Benchmarks / evidência (Compose local deprecated) |
 
-> O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**.
+**Frase operacional:** *SEED executa local; Core orquestra stack/HITL; Watch é cliente fino; YBY documenta o produto; o resto é arquivo.*
+
+> O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**. Stubs/protótipos (`YBY-brasil`, `FRANK_*`, Hume starter) → Archive no GitHub (não delete).
 
 ## Documentação
 

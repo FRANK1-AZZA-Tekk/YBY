@@ -19,7 +19,7 @@
 | FRANK_ZER0 | Arquivar após extração de lições hardware |
 | empathic-voice-interface-starter | Arquivar (referência EVI) |
 | yby-seed-local | Ops/benchmarks pessoais; Compose **deprecated** → yby-core |
-| codexskills | **Não arquivar** |
+| codexskills | Espelho fora do produto — arquivar ou private read-only; auditar skills antes de uso |
 
 ## Migração documental (Phase 2)
 
