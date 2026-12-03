@@ -1,5 +1,7 @@
 # ADR 0008 — Telemetria default off
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 

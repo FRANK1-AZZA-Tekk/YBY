@@ -1,5 +1,7 @@
 # ADR 0002 — Fontes de verdade produto / Core / SEED / Watch
 
+**Escopo:** produto/fronteira (YBY)
+
 - Status: Aceito
 - Data: 2026-12-02
 
