@@ -32,7 +32,9 @@ YBY documenta o produto; o resto é arquivo.
 | [yby-seed-local](https://github.com/FRANK1-AZZA-Tekk/yby-seed-local) | Benchmarks / evidência (Compose local deprecated) |
 
 
-> O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**. Stubs/protótipos (`YBY-brasil`, `FRANK_*`, Hume starter) → Archive no GitHub (não delete).
+> O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**.
+> Código em `src/yby_zero/` e `backend/` é **experimental/legado** — novas features de runtime vão para **yby-seed** / **yby-core** ([ADR 0005](docs/adr/0005-fronteira-core-seed.md)).
+> Stubs (`YBY-brasil`, `YBY-YOU-BY-YOURSELF`, `FRANK_*`) → manter como arquivo histórico; não usar para features. Hub Watch = **yby-seed** ([WATCH_CONTRACTS](https://github.com/FRANK1-AZZA-Tekk/yby-seed/blob/main/docs/WATCH_CONTRACTS.md)).
 
 ## Documentação
 
