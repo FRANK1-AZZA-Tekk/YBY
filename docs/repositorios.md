@@ -13,8 +13,8 @@
 
 | Repo | Destino |
 |---|---|
-| YBY-brasil | Arquivar (stub) |
-| YBY-YOU-BY-YOURSELF | Arquivar (stub) |
+| YBY-brasil | Stub superseded (`ARCHIVE.md`) — não canônico; não usar para features |
+| YBY-YOU-BY-YOURSELF | Stub superseded (`ARCHIVE.md`) — não canônico; não usar para features |
 | FRANK_ZERO | Arquivar (stub) |
 | FRANK_ZER0 | Arquivar após extração de lições hardware |
 | empathic-voice-interface-starter | Arquivar (referência EVI) |
