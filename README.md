@@ -4,6 +4,11 @@
 
 Princípio: **Function over Form**. Local-first. Privacidade por padrão.
 
+## Governança
+
+- [Governança do ecossistema](docs/governance.md)
+- [Contratos de integração](docs/integration-contracts.md)
+
 ## Ecossistema YBY
 
 SEED executa local; Core orquestra stack/HITL; Watch é cliente fino;
@@ -35,6 +40,12 @@ YBY documenta o produto; o resto é arquivo.
 > O `docker-compose.yml` neste repositório **não é canônico**. Use o Compose em **yby-core**.
 > Código em `src/yby_zero/` e `backend/` é **experimental/legado** — novas features de runtime vão para **yby-seed** / **yby-core** ([ADR 0005](docs/adr/0005-fronteira-core-seed.md)).
 > Stubs (`YBY-brasil`, `YBY-YOU-BY-YOURSELF`, `FRANK_*`) → manter como arquivo histórico; não usar para features. Hub Watch = **yby-seed** ([WATCH_CONTRACTS](https://github.com/FRANK1-AZZA-Tekk/yby-seed/blob/main/docs/WATCH_CONTRACTS.md)).
+
+## Próximas iniciativas
+
+- [Migrar código legado do YBY para branch legacy/yby-zero](https://github.com/FRANK1-AZZA-Tekk/YBY/issues)
+- [Consolidar Docker Compose canônico no yby-core](https://github.com/FRANK1-AZZA-Tekk/YBY/issues)
+- [Implementar onboarding YBY com 40 perguntas](https://github.com/FRANK1-AZZA-Tekk/YBY/issues)
 
 ## Documentação
 
