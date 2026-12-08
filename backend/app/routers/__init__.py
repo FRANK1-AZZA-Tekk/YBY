@@ -1,1 +1,0 @@
-"""Rotas do YBY Hub."""

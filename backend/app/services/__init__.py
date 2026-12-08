@@ -1,1 +1,0 @@
-"""Serviços do YBY Hub."""
